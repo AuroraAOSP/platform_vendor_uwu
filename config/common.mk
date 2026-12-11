@@ -26,7 +26,13 @@ WITH_GMS_COMMS_SUITE := $(UWU_SUPPORTS_TELEPHONY)
 # Allow vendor/extra to override any property by setting it first
 $(call inherit-product-if-exists, vendor/extra/product.mk)
 
+$(call inherit-product-if-exists, external/aurora-prism-studio/product.mk)
+$(call inherit-product-if-exists, vendor/aurora-proxy/product.mk)
+
 # uwuAOSP components
+# OmniJaws weather provider lives under vendor/aviumui and needs its namespace visible.
+PRODUCT_SOONG_NAMESPACES += vendor/aviumui
+
 PRODUCT_PACKAGES += \
     Updater \
     uwuSettingsExt \
@@ -34,8 +40,19 @@ PRODUCT_PACKAGES += \
     CatShare \
     Kotj \
     uwuPrism \
+    OmniJaws \
     ThemePicker \
     uwuTWSSpace
+
+# Aurora KDE Connect uses a separately prepared, signature-preserving APK.
+ifneq ($(wildcard vendor/aurora-interconnect/kdeconnect/KDEConnect.apk),)
+PRODUCT_PACKAGES += AuroraKDEConnect
+endif
+
+# Aurora Interconnect uses a separately prepared NectarLink APK.
+ifneq ($(wildcard vendor/aurora-interconnect/nectarlink/AuroraInterconnect.apk),)
+PRODUCT_PACKAGES += AuroraInterconnect
+endif
 
 # Lineage interfaces
 PRODUCT_PACKAGES += \
@@ -278,3 +295,9 @@ include vendor/uwu-versions/version.mk
 -include vendor/uwu-priv/keys/keys.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
+
+# Aurora ZeroTier Account (system app)
+$(call inherit-product-if-exists, vendor/aurora-zt-account/product.mk)
+
+# Aurora Backup (standalone ZeroTier directory backup)
+$(call inherit-product-if-exists, vendor/aurora-autobackup/product.mk)

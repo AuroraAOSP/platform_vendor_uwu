@@ -33,11 +33,11 @@ PRODUCT_PACKAGES += \
     PuiSystemIcon_PUIThemeSystemUIScreenRecordeIcon \
     PuiSystemIcon_PUIThemeSystemUIStatIcon \
     PuiSystemIcon_PUIThemeVolumePanelIcon \
-    PuiSystemIcon_PUIThemedLineagesBrightIcon \
-    PuiSystemIcon_PUIThemedLineagesQuickPanelIcon \
-    PuiSystemIcon_PUIThemedLineagesRingIcon \
-    PuiSystemIcon_PUIThemedLineagesSettingsIcon \
-    PuiSystemIcon_PUIThemedLineagesUSBAndroidIcons \
+    PuiSystemIcon_PUIThemedAuroraBrightIcon \
+    PuiSystemIcon_PUIThemedAuroraQuickPanelIcon \
+    PuiSystemIcon_PUIThemedAuroraRingIcon \
+    PuiSystemIcon_PUIThemedAuroraSettingsIcon \
+    PuiSystemIcon_PUIThemedAuroraUSBAndroidIcons \
     PuiSystemIcon_PUIThemedNX1SettingsIcon \
     PuiSystemIcon_PUIThemedQSIconCrd \
     PuiSystemIcon_PUIThemedSettingsIcon \

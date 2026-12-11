@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# Let init create the Prism staging directory created by init.uwu-system_ext.rc.
+
+allow init system_data_file:dir { add_name write search };
+allow init prism_theme_data_file:dir create_dir_perms;
+allow init prism_theme_data_file:file create_file_perms;
+allow init system_data_file:dir relabelfrom;
+allow init prism_theme_data_file:dir { relabelfrom relabelto };
+allow init prism_theme_data_file:file { relabelfrom relabelto };

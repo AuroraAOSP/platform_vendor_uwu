@@ -10,3 +10,10 @@ service uwu-bugreport /system/bin/dumpstate -d -p -z
     disabled
     oneshot
     keycodes 114 115 116
+
+# PrismEngine system theme staging. The privileged Studio is not uid 1000, so
+# /data/system is not writable by DAC; create the pinned directory for it and
+# let SELinux restrict which domains may read/write the staged assets.
+on post-fs-data
+    mkdir /data/system/prism 0777 system system
+    restorecon_recursive /data/system/prism

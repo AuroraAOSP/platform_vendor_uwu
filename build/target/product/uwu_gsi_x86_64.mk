@@ -19,3 +19,8 @@ include vendor/uwu/build/target/product/uwu_generic_target.mk
 TARGET_NO_KERNEL_OVERRIDE := true
 
 PRODUCT_NAME := uwu_gsi_x86_64
+
+# Aurora Interconnect uses a separately prepared NectarLink APK.
+ifneq ($(wildcard vendor/aurora-interconnect/nectarlink/AuroraInterconnect.apk),)
+PRODUCT_PACKAGES += AuroraInterconnect
+endif

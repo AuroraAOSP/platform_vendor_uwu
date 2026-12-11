@@ -263,41 +263,41 @@ runtime_resource_overlay {
 }
 
 runtime_resource_overlay {
-    name: "PuiSystemIcon_PUIThemedLineagesBrightIcon",
-    manifest: "overlays/PUIThemedLineagesBrightIcon/AndroidManifest.xml",
-    resource_dirs: ["overlays/PUIThemedLineagesBrightIcon/res"],
+    name: "PuiSystemIcon_PUIThemedAuroraBrightIcon",
+    manifest: "overlays/PUIThemedAuroraBrightIcon/AndroidManifest.xml",
+    resource_dirs: ["overlays/PUIThemedAuroraBrightIcon/res"],
     certificate: "platform",
     product_specific: true,
 }
 
 runtime_resource_overlay {
-    name: "PuiSystemIcon_PUIThemedLineagesQuickPanelIcon",
-    manifest: "overlays/PUIThemedLineagesQuickPanelIcon/AndroidManifest.xml",
-    resource_dirs: ["overlays/PUIThemedLineagesQuickPanelIcon/res"],
+    name: "PuiSystemIcon_PUIThemedAuroraQuickPanelIcon",
+    manifest: "overlays/PUIThemedAuroraQuickPanelIcon/AndroidManifest.xml",
+    resource_dirs: ["overlays/PUIThemedAuroraQuickPanelIcon/res"],
     certificate: "platform",
     product_specific: true,
 }
 
 runtime_resource_overlay {
-    name: "PuiSystemIcon_PUIThemedLineagesRingIcon",
-    manifest: "overlays/PUIThemedLineagesRingIcon/AndroidManifest.xml",
-    resource_dirs: ["overlays/PUIThemedLineagesRingIcon/res"],
+    name: "PuiSystemIcon_PUIThemedAuroraRingIcon",
+    manifest: "overlays/PUIThemedAuroraRingIcon/AndroidManifest.xml",
+    resource_dirs: ["overlays/PUIThemedAuroraRingIcon/res"],
     certificate: "platform",
     product_specific: true,
 }
 
 runtime_resource_overlay {
-    name: "PuiSystemIcon_PUIThemedLineagesSettingsIcon",
-    manifest: "overlays/PUIThemedLineagesSettingsIcon/AndroidManifest.xml",
-    resource_dirs: ["overlays/PUIThemedLineagesSettingsIcon/res"],
+    name: "PuiSystemIcon_PUIThemedAuroraSettingsIcon",
+    manifest: "overlays/PUIThemedAuroraSettingsIcon/AndroidManifest.xml",
+    resource_dirs: ["overlays/PUIThemedAuroraSettingsIcon/res"],
     certificate: "platform",
     product_specific: true,
 }
 
 runtime_resource_overlay {
-    name: "PuiSystemIcon_PUIThemedLineagesUSBAndroidIcons",
-    manifest: "overlays/PUIThemedLineagesUSBAndroidIcons/AndroidManifest.xml",
-    resource_dirs: ["overlays/PUIThemedLineagesUSBAndroidIcons/res"],
+    name: "PuiSystemIcon_PUIThemedAuroraUSBAndroidIcons",
+    manifest: "overlays/PUIThemedAuroraUSBAndroidIcons/AndroidManifest.xml",
+    resource_dirs: ["overlays/PUIThemedAuroraUSBAndroidIcons/res"],
     certificate: "platform",
     product_specific: true,
 }

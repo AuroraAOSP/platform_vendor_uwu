@@ -1,4 +1,15 @@
-# uwuAOSP version
+# AuroraAOSP version
+ro.aurora.brand                        u:object_r:build_prop:s0 exact string
+ro.aurora.release                      u:object_r:build_prop:s0 exact string
+ro.aurora.version                      u:object_r:build_prop:s0 exact string
+ro.aurora.display.version              u:object_r:build_prop:s0 exact string
+ro.aurora.build.version                u:object_r:build_prop:s0 exact string
+ro.aurora.releasetype                  u:object_r:build_prop:s0 exact string
+ro.aurora.device                       u:object_r:build_prop:s0 exact string
+ro.aurora.maintainer                   u:object_r:build_prop:s0 exact string
+ro.modversion                          u:object_r:build_prop:s0 exact string
+
+# Legacy uwuAOSP version (read-fallback compatibility)
 ro.uwu.release                         u:object_r:build_prop:s0 exact string
 ro.uwu.version                         u:object_r:build_prop:s0 exact string
 ro.uwu.display.version                 u:object_r:build_prop:s0 exact string

@@ -39,7 +39,7 @@ function breakfast()
             variant="userdebug"
         fi
 
-        lunch "uwu_$target" "$aosp_target_release" "$variant"
+        lunch "aurora_$target" "$aosp_target_release" "$variant"
     fi
 }
 
@@ -143,7 +143,7 @@ function dopush()
         echo "Device Found."
     fi
 
-    if [ "$FORCE_PUSH" = "true" ] || { [ -n "$UWU_BUILD" ] && [ "$(adb shell getprop ro.uwu.device | tr -d '\r')" = "$UWU_BUILD" ]; };
+    if [ "$FORCE_PUSH" = "true" ] || { [ -n "$UWU_BUILD" ] && { [ "$(adb shell getprop ro.aurora.device | tr -d '\r')" = "$UWU_BUILD" ] || [ "$(adb shell getprop ro.uwu.device | tr -d '\r')" = "$UWU_BUILD" ]; }; };
     then
     # retrieve IP and PORT info if we're using a TCP connection
     TCPIPPORT=$(adb devices \

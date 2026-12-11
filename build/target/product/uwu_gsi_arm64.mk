@@ -24,3 +24,8 @@ PRODUCT_NAME := uwu_gsi_arm64
 PRODUCT_DEVICE := generic_arm64
 
 PRODUCT_ENFORCE_ARTIFACT_PATH_REQUIREMENTS :=
+
+# Aurora Interconnect uses a separately prepared NectarLink APK.
+ifneq ($(wildcard vendor/aurora-interconnect/nectarlink/AuroraInterconnect.apk),)
+PRODUCT_PACKAGES += AuroraInterconnect
+endif

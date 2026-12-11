@@ -16,5 +16,13 @@ UWU_DEVICE_TYPE := phone
 UWU_SUPPORTS_TELEPHONY := true
 $(call inherit-product, vendor/uwu/config/common.mk)
 
+# Generic Aurora validation builds use the checked-out Mainline sources.
+# The release flags otherwise select Google prebuilts absent from this manifest.
+PRODUCT_MODULE_BUILD_FROM_SOURCE := true
+
+# This manifest intentionally omits Calendar; the unused AOSP image references it.
+$(call soong_config_set_bool,aurora,skip_unused_aosp_image,true)
+
+
 # Disable soong defined system image for now
 USE_SOONG_DEFINED_SYSTEM_IMAGE := false

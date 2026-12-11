@@ -1,8 +1,8 @@
 function __print_uwu_functions_help() {
 cat <<EOF
-Additional uwuAOSP functions:
+Additional AuroraAOSP functions:
 - brunch:          Runs "breakfast" and "m otapackage" for the provided device target.
-- breakfast:       Selects a uwuAOSP lunch target.
+- breakfast:       Selects an AuroraAOSP lunch target.
 - mmp:             Temporarily unavailable.
 - mmmp:            Temporarily unavailable.
 - mkap:            Temporarily unavailable.
