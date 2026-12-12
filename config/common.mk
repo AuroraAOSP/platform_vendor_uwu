@@ -37,7 +37,6 @@ PRODUCT_PACKAGES += \
     Updater \
     uwuSettingsExt \
     uwuClock \
-    CatShare \
     Kotj \
     uwuPrism \
     OmniJaws \

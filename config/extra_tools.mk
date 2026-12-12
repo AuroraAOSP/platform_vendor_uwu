@@ -39,7 +39,6 @@ PRODUCT_PACKAGES += \
     zstd
 
 PRODUCT_PACKAGES_DEBUG += \
-    adb_root \
     getcap \
     setcap \
     procmem
@@ -49,4 +48,9 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
     system/bin/getcap \
     system/bin/setcap \
     system/bin/procmem
+endif
+
+# AuroraAOSP: adb_root strictly limited to eng builds (VoltageOS ab2d382c)
+ifneq ($(filter eng,$(TARGET_BUILD_VARIANT)),)
+PRODUCT_PACKAGES += adb_root
 endif
