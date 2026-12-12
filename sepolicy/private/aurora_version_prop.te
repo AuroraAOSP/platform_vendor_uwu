@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+# Restrict AuroraAOSP / legacy uwuAOSP ROM version properties so third-party
+# untrusted_app processes cannot enumerate or read them directly.
+
+system_internal_prop(aurora_version_prop)
+
+get_prop(init, aurora_version_prop)
+get_prop(system_server, aurora_version_prop)
+get_prop(system_app, aurora_version_prop)
+get_prop(platform_app, aurora_version_prop)
+get_prop(platform_app_36, aurora_version_prop)
+get_prop(priv_app, aurora_version_prop)
+get_prop(priv_app_36, aurora_version_prop)
+get_prop(updater_app, aurora_version_prop)
+get_prop(shell, aurora_version_prop)
