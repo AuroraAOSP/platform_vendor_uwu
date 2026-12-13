@@ -17,3 +17,8 @@ allow { platform_app platform_app_36 } prism_theme_data_file:file create_file_pe
 
 allow system_app prism_theme_data_file:dir r_dir_perms;
 allow system_app prism_theme_data_file:file r_file_perms;
+
+# Boot animation service reads staged Prism bootanimation.zip when safe_mode.flag is absent
+allow bootanim system_data_file:dir search;
+allow bootanim prism_theme_data_file:dir r_dir_perms;
+allow bootanim prism_theme_data_file:file r_file_perms;
